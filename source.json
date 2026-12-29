@@ -1,0 +1,27 @@
+{
+  "name": "US · Avocado wholesale",
+  "hosts": [
+    "marsapi.ams.usda.gov"
+  ],
+  "credentials": [
+    "AMS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_avocado_wholesale",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "AMS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_AVOCADO_WHOLESALE_DAILY.csv",
+          "US_AVOCADO_WHOLESALE_DAILY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
